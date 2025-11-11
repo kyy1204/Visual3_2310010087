@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>18</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuGuru">
+    <property name="title">
+     <string>Halaman Aplikasi</string>
+    </property>
+    <addaction name="actionGuru"/>
+    <addaction name="actionRuang"/>
+    <addaction name="actionKelas"/>
+    <addaction name="actionMata_pelajaran"/>
+    <addaction name="actionSiswa"/>
+    <addaction name="actionJadwal_pelajaran"/>
+    <addaction name="actionNilai"/>
+   </widget>
+   <addaction name="menuGuru"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionGuru">
+   <property name="text">
+    <string>Guru</string>
+   </property>
+  </action>
+  <action name="actionRuang">
+   <property name="text">
+    <string>Ruang</string>
+   </property>
+  </action>
+  <action name="actionKelas">
+   <property name="text">
+    <string>Kelas</string>
+   </property>
+  </action>
+  <action name="actionMata_pelajaran">
+   <property name="text">
+    <string>Mata_pelajaran</string>
+   </property>
+  </action>
+  <action name="actionSiswa">
+   <property name="text">
+    <string>Siswa</string>
+   </property>
+  </action>
+  <action name="actionJadwal_pelajaran">
+   <property name="text">
+    <string>Jadwal_pelajaran</string>
+   </property>
+  </action>
+  <action name="actionNilai">
+   <property name="text">
+    <string>Nilai</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
